@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-11-30T1943Z-armed-conflict",
+  "collectedAt": "2026-11-30T19:43:14Z",
+  "brief": {
+    "id": "armed-conflict",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "7a17c532"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20998",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T16:54:07Z",
+      "retrievedAt": "2026-11-30T19:43:14Z",
+      "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
+      "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
+      "placeNames": [
+        "Kharkiv"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20995",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T15:22:01Z",
+      "retrievedAt": "2026-11-30T19:43:14Z",
+      "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
+      "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
+      "placeNames": [
+        "Zaporizhzhia"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n3kbwj3jta2u",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-11-30T17:45:15Z",
+      "retrievedAt": "2026-11-30T19:43:14Z",
+      "contentHash": "sha256:b486a3f7eddf9e535a1b029c0ef9cfdd15178ca131875bbd6e7538733ec9a471",
+      "excerpt": "Rebels take key town in eastern Congo in renewed push against army reut.rs/4zOUFPO",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n3i4ev76rt2n",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-11-29T21:00:31Z",
+      "retrievedAt": "2026-11-30T19:43:14Z",
+      "contentHash": "sha256:30063622acb5fe7cb8697d2ede2a1c6c347abcfaa42ae6ce04f3f19ff5c7ed2e",
+      "excerpt": "Pakistani authorities say gunmen have ambushed two vehicles carrying coal miners in southwestern Pakistan and killed 11 people before fleeing the scene.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/afp.com/post/3n3em2rtpyb2m",
+      "platform": "bluesky",
+      "channel": "afp.com",
+      "postedAt": "2026-11-28T11:30:37Z",
+      "retrievedAt": "2026-11-30T19:43:14Z",
+      "contentHash": "sha256:3cecfe0217cbe6ae6fa8d9a16f07566f844a5ce83194e47e74879f1e609391f6",
+      "excerpt": "🇸🇾 En Syrie, une jeune mère espère qu'une réforme de la loi lui permettra de transmettre sa nationalité à ses deux filles, nées de pères jihadistes, irakien et chinois, tous deux décédés ⤵️",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3k5q3pdzp2s",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-11-30T16:30:04Z",
+      "retrievedAt": "2026-11-30T19:43:14Z",
+      "contentHash": "sha256:94c6590d135830f4cffe5ea9b67139b6030112cd08ec00eca562f239b5b86ae0",
+      "excerpt": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3jvduwisb2m",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-11-30T14:00:04Z",
+      "retrievedAt": "2026-11-30T19:43:14Z",
+      "contentHash": "sha256:79674e0d712620df912b715f68733df3a29dc971706627f65dbae54ff8349b09",
+      "excerpt": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire' https://aje.news/tqgfcd",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3j2jkb66b2p",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-11-30T06:00:04Z",
+      "retrievedAt": "2026-11-30T19:43:14Z",
+      "contentHash": "sha256:90e3d1480b2f95cc917216506dd1eff3b06b531af92d2c980a42d79941372f85",
+      "excerpt": "Yemen president to continue military operations ‘until Houthis defeated’ https://aje.news/r9l8vn",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n3hjuprypc25",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-11-29T15:29:26Z",
+      "retrievedAt": "2026-11-30T19:43:14Z",
+      "contentHash": "sha256:5bd2c9cae8eaec4bfd839e6caeadc7b7c682843331fe5930667721cd67e7e16d",
+      "excerpt": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels. n.pr/4tqPMuR",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "collected",
+        "read": 12,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "nothing matched",
+        "read": 20,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 3,
+        "collected": 3
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}

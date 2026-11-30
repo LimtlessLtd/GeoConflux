@@ -1,51 +1,37 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-11-01T1347Z-maritime-chokepoints",
-  "collectedAt": "2026-11-01T13:47:30Z",
+  "bundleId": "2026-11-30T1943Z-maritime-chokepoints",
+  "collectedAt": "2026-11-30T19:43:50Z",
   "brief": {
     "id": "maritime-chokepoints",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "33116876"
+    "runId": "f073907f"
   },
   "items": [
     {
       "kind": "userGenerated",
-      "url": "https://t.me/tass_agency/403467",
-      "platform": "telegram",
-      "channel": "tass_agency",
-      "postedAt": "2026-11-01T12:03:21Z",
-      "retrievedAt": "2026-11-01T13:47:30Z",
-      "contentHash": "sha256:e1f25926a27e648d9d190f63d3b0c74c8f32ab34dc836d4c3515ca2e044959a8",
-      "excerpt": "Первая группа моряков с арестованного в Индии танкера Unity отправится на родину 31 октября, остальные — в начале ноября, сообщает генконсульство РФ.Первые члены экипажа российского танкера Unity возвращаются на родину, сообщила ТАСС родственница одного из моряков.",
-      "placeNames": [
-        "Октябр"
-      ],
-      "relatedTo": []
-    },
-    {
-      "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3mz7kksx2rr2u",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3jlbyipo22s",
       "platform": "bluesky",
       "channel": "aljazeera.com",
-      "postedAt": "2026-11-01T00:30:06Z",
-      "retrievedAt": "2026-11-01T13:47:30Z",
-      "contentHash": "sha256:735b3d1c96b0faed051bf47b8272863e6744c440a226ee16648c5946524bf1b3",
-      "excerpt": "Iran war live: Araghchi says talks under way on 2-day plan to reopen Hormuz https://aje.news/3nxml3",
+      "postedAt": "2026-11-30T11:00:04Z",
+      "retrievedAt": "2026-11-30T19:43:50Z",
+      "contentHash": "sha256:1513b96bcc8ec53b41c28335ed1446da18395c7953f160e67daa5d4c68fa1b84",
+      "excerpt": "Is Iran carrying out double-tap attacks on ships passing through Hormuz? https://aje.news/velb52",
       "placeNames": [],
       "relatedTo": []
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3mz755n2s442i",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3ivilrfoe2d",
       "platform": "bluesky",
       "channel": "aljazeera.com",
-      "postedAt": "2026-10-31T20:30:05Z",
-      "retrievedAt": "2026-11-01T13:47:30Z",
-      "contentHash": "sha256:3ccf2ce63cf39e01682781c32d2f65b850f8d773a21ab0cfe068393a3a1304f3",
-      "excerpt": "Turkiye’s Erdogan urges Russia and Ukraine to stop Black Sea attacks https://aje.news/3gyxf4",
+      "postedAt": "2026-11-30T04:30:03Z",
+      "retrievedAt": "2026-11-30T19:43:50Z",
+      "contentHash": "sha256:57e83df5546ef33d05d299154d1a30649f3ce1f544c9e92a3b0834dc3620540b",
+      "excerpt": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
       "placeNames": [],
       "relatedTo": []
     }
@@ -73,10 +59,10 @@
       },
       {
         "channel": "telegram/tass_agency",
-        "outcome": "collected",
-        "read": 19,
-        "matched": 1,
-        "collected": 1
+        "outcome": "nothing matched",
+        "read": 20,
+        "matched": 0,
+        "collected": 0
       },
       {
         "channel": "bluesky/reuters.com",
