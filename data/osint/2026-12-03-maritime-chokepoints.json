@@ -1,37 +1,25 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-11-03T1439Z-maritime-chokepoints",
-  "collectedAt": "2026-11-03T14:39:27Z",
+  "bundleId": "2026-12-03T0814Z-maritime-chokepoints",
+  "collectedAt": "2026-12-03T08:14:31Z",
   "brief": {
     "id": "maritime-chokepoints",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "5c4c2b4a"
+    "runId": "d8b2f85b"
   },
   "items": [
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/apnews.com/post/3mzeqba2cvl2y",
+      "url": "https://bsky.app/profile/apnews.com/post/3n3oiuw2ygn2v",
       "platform": "bluesky",
       "channel": "apnews.com",
-      "postedAt": "2026-11-03T01:55:25Z",
-      "retrievedAt": "2026-11-03T14:39:27Z",
-      "contentHash": "sha256:95163da17c6459f9bdc48f1d828ffc9c3b573b5aa554d1ddaa4fb5dc7e5f7877",
-      "excerpt": "BREAKING: The U.S. has conducted defensive strikes on some Iranian targets in the Strait of Hormuz, a U.S. official says.",
-      "placeNames": [],
-      "relatedTo": []
-    },
-    {
-      "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3mzen6cgjgu2m",
-      "platform": "bluesky",
-      "channel": "aljazeera.com",
-      "postedAt": "2026-11-03T01:00:05Z",
-      "retrievedAt": "2026-11-03T14:39:27Z",
-      "contentHash": "sha256:f83a360763bebf947b2c25efe68120fc6c5f738884fb3047e5900ccf30dc947b",
-      "excerpt": "Tehran says the US must lift its naval blockade and meet its demands in full before any agreement is reached.",
+      "postedAt": "2026-12-02T10:00:16Z",
+      "retrievedAt": "2026-12-03T08:14:31Z",
+      "contentHash": "sha256:8177ceee3ee314fab3eaa2d2b2c92d845d1018f84c41ef0e051a4f22b1dc6684",
+      "excerpt": "Substantial amounts of oil are flowing through the Strait of Hormuz under the protection of U.S. forces even as Iran attacks more ships in the region. Analysts say current workarounds to move oil are unsustainable and vulnerable to sudden escalations.",
       "placeNames": [],
       "relatedTo": []
     }
@@ -60,7 +48,7 @@
       {
         "channel": "telegram/tass_agency",
         "outcome": "nothing matched",
-        "read": 19,
+        "read": 20,
         "matched": 0,
         "collected": 0
       },
@@ -87,10 +75,10 @@
       },
       {
         "channel": "bluesky/aljazeera.com",
-        "outcome": "collected",
+        "outcome": "nothing matched",
         "read": 40,
-        "matched": 1,
-        "collected": 1
+        "matched": 0,
+        "collected": 0
       },
       {
         "channel": "bluesky/npr.org",
