@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-04T1521Z-maritime-chokepoints",
+  "collectedAt": "2026-12-04T15:21:21Z",
+  "brief": {
+    "id": "maritime-chokepoints",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "a9bf2b5e"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n3qzdymh2426",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-03T10:00:22Z",
+      "retrievedAt": "2026-12-04T15:21:21Z",
+      "contentHash": "sha256:3339dbf1725520fc66c7519133591bee6208ad701bb7e7ab5c80d9e77e2006d4",
+      "excerpt": "Spanish naval commandos on a European Union mission in the Indian Ocean boarded a vessel suspected of being part of Russia’s shadow fleet that attempts to thwart sanctions enacted in the wake of Moscow’s full-scale invasion of Ukraine in 2022, officials said,",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3ttubvncx2h",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-04T13:00:05Z",
+      "retrievedAt": "2026-12-04T15:21:21Z",
+      "contentHash": "sha256:c8887de93c37c389dd0a592ff51e853b67e6626ebb122224adeecdaf0e9d77ec",
+      "excerpt": "Why are attacks intensifying in the Strait of Hormuz and what’s next? https://aje.news/7fkt4x",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3teriic4s2k",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-04T08:30:05Z",
+      "retrievedAt": "2026-12-04T15:21:21Z",
+      "contentHash": "sha256:b7298ea56c17317cf510324c2a1c1e0bb1eb0696b1a99515026c9420ad132e06",
+      "excerpt": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3slmtlfzm2v",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-04T01:00:05Z",
+      "retrievedAt": "2026-12-04T15:21:21Z",
+      "contentHash": "sha256:37e5fc91a4e3e3cec4cda0a8c7e35b6b9fbdb86e310c051e5fab31f45d2170ee",
+      "excerpt": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "nothing matched",
+        "read": 12,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "nothing matched",
+        "read": 19,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 3,
+        "collected": 3
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}

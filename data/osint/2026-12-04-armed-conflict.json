@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-11-05T1456Z-armed-conflict",
-  "collectedAt": "2026-11-05T14:56:56Z",
+  "bundleId": "2026-12-04T1520Z-armed-conflict",
+  "collectedAt": "2026-12-04T15:20:44Z",
   "brief": {
     "id": "armed-conflict",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "ef7e58fa"
+    "runId": "f1c66d1e"
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T16:54:07Z",
-      "retrievedAt": "2026-11-05T14:56:56Z",
+      "retrievedAt": "2026-12-04T15:20:44Z",
       "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
       "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
       "placeNames": [
@@ -31,12 +31,38 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T15:22:01Z",
-      "retrievedAt": "2026-11-05T14:56:56Z",
+      "retrievedAt": "2026-12-04T15:20:44Z",
       "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
       "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
       "placeNames": [
         "Zaporizhzhia"
       ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3sxedfakg2h",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-04T04:30:05Z",
+      "retrievedAt": "2026-12-04T15:20:44Z",
+      "contentHash": "sha256:c403a6f1cecada0680cf3880888a3baa622831225943bc5fc46fb181f552fe2a",
+      "excerpt": "UN chief condemns drone strike on humanitarian site in Sudan https://aje.news/sebijo",
+      "placeNames": [
+        "Uman"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n3tm665agf2p",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-04T10:42:27Z",
+      "retrievedAt": "2026-12-04T15:20:44Z",
+      "contentHash": "sha256:74f4393f8f9014d16f0bc32e8294dbaad250b43ccc31ebbbdce8553819ee8588",
+      "excerpt": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine. n.pr/4tC3Hyr",
+      "placeNames": [],
       "relatedTo": []
     }
   ],
@@ -59,7 +85,7 @@
       {
         "channel": "telegram/tass_agency",
         "outcome": "nothing matched",
-        "read": 20,
+        "read": 19,
         "matched": 0,
         "collected": 0
       },
@@ -86,17 +112,17 @@
       },
       {
         "channel": "bluesky/aljazeera.com",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 1,
+        "collected": 1
       },
       {
         "channel": "bluesky/npr.org",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 1,
+        "collected": 1
       },
       {
         "channel": "bluesky/bbcnews.bsky.social",
