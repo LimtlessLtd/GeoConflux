@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-05T1556Z-maritime-chokepoints",
+  "collectedAt": "2026-12-05T15:56:16Z",
+  "brief": {
+    "id": "maritime-chokepoints",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "cc0870d5"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n3wcwmmwqy2r",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-05T12:35:09Z",
+      "retrievedAt": "2026-12-05T15:56:16Z",
+      "contentHash": "sha256:e7d2ef0dc9965af32e281c46aa9fa547e9ba9cb3103b692631b32b30c9618fec",
+      "excerpt": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says reut.rs/4tBE9Bi",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n3w5vpn6yd27",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-05T11:05:10Z",
+      "retrievedAt": "2026-12-05T15:56:16Z",
+      "contentHash": "sha256:a6e504bb17dbd091d98679d763214103b035b88a92b21aa5c1db3ddb178e59a8",
+      "excerpt": "As crisis bites, Cuba`s endangered sea turtles fend for themselves reut.rs/4jCLZWR",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n3w4a27xh62k",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-05T10:35:09Z",
+      "retrievedAt": "2026-12-05T15:56:16Z",
+      "contentHash": "sha256:bc0d9250454ab75fe9b08ddd71def7dd731604dbc83f137b299254f114c0487b",
+      "excerpt": "Hormuz disruption to delay Qatar's North Field expansion, minister says reut.rs/3VFbnTY",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n3uyovztxv2g",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-04T23:59:13Z",
+      "retrievedAt": "2026-12-05T15:56:16Z",
+      "contentHash": "sha256:cbccb0a4d95796c7733a1bfc4ac9d99174472f6bd6cca0ad203373ef69bace1e",
+      "excerpt": "BREAKING: An F-16 fighter jet has gone down over the Strait of Hormuz and a drone boat has helped rescue the pilot, a U.S. official says.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3waxwkv2s2z",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-05T12:00:05Z",
+      "retrievedAt": "2026-12-05T15:56:16Z",
+      "contentHash": "sha256:0b670336536694759c3d8024d2ffc96d8fc72324e092150b0deb8261e4fd0a62",
+      "excerpt": "US F-16 aircraft downed near Hormuz: What happened and how? https://aje.news/trxgij",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n3v5rfmjwe2h",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-05T01:30:05Z",
+      "retrievedAt": "2026-12-05T15:56:16Z",
+      "contentHash": "sha256:467719dd4e1ac98bdf183c0bdb2efc268419e872ed388f6a841cea44c7035db8",
+      "excerpt": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "nothing matched",
+        "read": 12,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "nothing matched",
+        "read": 20,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 3,
+        "collected": 3
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}
