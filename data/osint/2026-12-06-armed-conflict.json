@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-06T1557Z-armed-conflict",
+  "collectedAt": "2026-12-06T15:57:13Z",
+  "brief": {
+    "id": "armed-conflict",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "721fb277"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20998",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T16:54:07Z",
+      "retrievedAt": "2026-12-06T15:57:13Z",
+      "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
+      "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
+      "placeNames": [
+        "Kharkiv"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20995",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T15:22:01Z",
+      "retrievedAt": "2026-12-06T15:57:13Z",
+      "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
+      "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
+      "placeNames": [
+        "Zaporizhzhia"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n3z5qjetbx2n",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-06T15:40:15Z",
+      "retrievedAt": "2026-12-06T15:57:13Z",
+      "contentHash": "sha256:122b641f5718f167f150042a9fefa6957a1a7095d4d12e4c696b682370685a26",
+      "excerpt": "Drone strikes Riyadh’s landmark Faisaliah tower reut.rs/4ffMQLR",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n3yqxok7d42r",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-06T11:51:37Z",
+      "retrievedAt": "2026-12-06T15:57:13Z",
+      "contentHash": "sha256:bd65ca7387e224f1f6e6426e56d097fa39b2531ace631abceeb797106b3d96cc",
+      "excerpt": "BREAKING: At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n3x75znq4r2d",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-05T21:00:22Z",
+      "retrievedAt": "2026-12-06T15:57:13Z",
+      "contentHash": "sha256:68405e4f94b6d464201b9f8c9e41472cdcf31de2a9a5277de10fbdabd1b70fec",
+      "excerpt": "She doesn’t want the world to look away from her husband.Ukrainian soldier Oleksandr “Sasha” Pylypets lost both eyes, hands and much of his face in a Russian drone strike.People should see him to grasp the cost of war, she says, but also what it failed to take: his humor, determination and love.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n3wib5fml62z",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-05T14:10:31Z",
+      "retrievedAt": "2026-12-06T15:57:13Z",
+      "contentHash": "sha256:b88f5a0428855c64ae92f652d7c54abc85e0f90ac88df7c597d1c4638f3ac128",
+      "excerpt": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage. n.pr/4zZW8mz",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n3vpyvok7c2s",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-05T06:56:25Z",
+      "retrievedAt": "2026-12-06T15:57:13Z",
+      "contentHash": "sha256:0a78206555d53e62c8eb0fe1f9c9db0c11e44c8149f1bf274d1c1f157952f1f3",
+      "excerpt": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary. n.pr/491Jjxe",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n3tm665agf2p",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-04T10:42:27Z",
+      "retrievedAt": "2026-12-06T15:57:13Z",
+      "contentHash": "sha256:74f4393f8f9014d16f0bc32e8294dbaad250b43ccc31ebbbdce8553819ee8588",
+      "excerpt": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine. n.pr/4tC3Hyr",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "collected",
+        "read": 12,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "nothing matched",
+        "read": 20,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 3,
+        "collected": 3
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}
