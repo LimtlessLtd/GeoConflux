@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-11-09T1650Z-armed-conflict",
-  "collectedAt": "2026-11-09T16:50:40Z",
+  "bundleId": "2026-12-08T1903Z-armed-conflict",
+  "collectedAt": "2026-12-08T19:03:04Z",
   "brief": {
     "id": "armed-conflict",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "9a02eddd"
+    "runId": "dd869d7f"
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T16:54:07Z",
-      "retrievedAt": "2026-11-09T16:50:40Z",
+      "retrievedAt": "2026-12-08T19:03:04Z",
       "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
       "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
       "placeNames": [
@@ -31,7 +31,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T15:22:01Z",
-      "retrievedAt": "2026-11-09T16:50:40Z",
+      "retrievedAt": "2026-12-08T19:03:04Z",
       "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
       "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
       "placeNames": [
@@ -41,25 +41,49 @@
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/reuters.com/post/3mzv3tj3k3n2w",
+      "url": "https://bsky.app/profile/apnews.com/post/3n45qpa7b672z",
       "platform": "bluesky",
-      "channel": "reuters.com",
-      "postedAt": "2026-11-09T14:05:06Z",
-      "retrievedAt": "2026-11-09T16:50:40Z",
-      "contentHash": "sha256:7e7e7aaeec6d7e5edf44dffb37a3a974c3737d54400e568fd8e345e753e831fc",
-      "excerpt": "Syria, Jordan seek to mend ties after deadly airstrikes, sign cooperation deals reut.rs/4k6n6Vy",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-08T11:30:12Z",
+      "retrievedAt": "2026-12-08T19:03:04Z",
+      "contentHash": "sha256:c699902add31e88df0ec90c06bd6d5eeeb45fe464994ee216275495835fc623d",
+      "excerpt": "Pakistan says that it carried out an overnight airstrike in Afghanistan's southwestern Nimroz province that killed more than three dozen militants at a compound it linked to the deadly attack on the Reko Diq mining project in southwest Pakistan.",
       "placeNames": [],
       "relatedTo": []
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/apnews.com/post/3mzu222rfv32e",
+      "url": "https://bsky.app/profile/apnews.com/post/3n44gsqugwe2v",
       "platform": "bluesky",
       "channel": "apnews.com",
-      "postedAt": "2026-11-09T04:00:18Z",
-      "retrievedAt": "2026-11-09T16:50:40Z",
-      "contentHash": "sha256:fde38794c7d3f2fb9f2fde31f7e6b266cef5c3116ebfe59ea477a70b944c2429",
-      "excerpt": "Kyle Whittingham has made his first major move as Michigan's coach, firing embattled offensive coordinator Jason Beck.",
+      "postedAt": "2026-12-07T23:00:33Z",
+      "retrievedAt": "2026-12-08T19:03:04Z",
+      "contentHash": "sha256:662cd1e0d8ae1e6369962affc9c08912b81b866b2d53c2e35a51998dc540a11c",
+      "excerpt": "The struggling Los Angeles Chargers have fired offensive coordinator Mike McDaniel just 12 games into his tenure.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n456axnu272z",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-08T06:00:06Z",
+      "retrievedAt": "2026-12-08T19:03:04Z",
+      "contentHash": "sha256:c9d149f2b213f2236bbd09355005197a460a961e40e3cdfe3bb9df018a3e4ae0",
+      "excerpt": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says https://aje.news/7xtein",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n3zgwk7gel2j",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-06T18:24:41Z",
+      "retrievedAt": "2026-12-08T19:03:04Z",
+      "contentHash": "sha256:ca77db2a7bbd4e1cb0ca41575e415bf90aba21c79e98d9d33db598ba0f37dc33",
+      "excerpt": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war. n.pr/3Yc8YAT",
       "placeNames": [],
       "relatedTo": []
     }
@@ -89,17 +113,17 @@
       },
       {
         "channel": "bluesky/reuters.com",
-        "outcome": "collected",
+        "outcome": "nothing matched",
         "read": 40,
-        "matched": 1,
-        "collected": 1
+        "matched": 0,
+        "collected": 0
       },
       {
         "channel": "bluesky/apnews.com",
         "outcome": "collected",
         "read": 40,
-        "matched": 1,
-        "collected": 1
+        "matched": 2,
+        "collected": 2
       },
       {
         "channel": "bluesky/afp.com",
@@ -110,17 +134,17 @@
       },
       {
         "channel": "bluesky/aljazeera.com",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 1,
+        "collected": 1
       },
       {
         "channel": "bluesky/npr.org",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 1,
+        "collected": 1
       },
       {
         "channel": "bluesky/bbcnews.bsky.social",

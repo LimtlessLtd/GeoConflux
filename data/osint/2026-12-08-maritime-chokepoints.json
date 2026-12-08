@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-08T1903Z-maritime-chokepoints",
+  "collectedAt": "2026-12-08T19:03:43Z",
+  "brief": {
+    "id": "maritime-chokepoints",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "d675bb56"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/tass_agency/409608",
+      "platform": "telegram",
+      "channel": "tass_agency",
+      "postedAt": "2026-12-08T18:13:01Z",
+      "retrievedAt": "2026-12-08T19:03:43Z",
+      "contentHash": "sha256:a96564b1a2b461cf9293b7accc6372411c57c0bc8d7832c0934105a5e8b115da",
+      "excerpt": "В Калининграде достаточно топлива для ежемесячных потребностей без ограничений, заявил губернатор Беспрозванных. Он добавил, что обсудил вопросы по бензину АИ-92 с руководством сети \"Балтнефть\". На АЗС этой сети временно нет АИ-92 из-за ремонта судна, которое перевозило топливо для компании. Новую партию уже перегружают на другое судно. На АЗС других компаний проблем нет.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/tass_agency/409607",
+      "platform": "telegram",
+      "channel": "tass_agency",
+      "postedAt": "2026-12-08T18:01:01Z",
+      "retrievedAt": "2026-12-08T19:03:43Z",
+      "contentHash": "sha256:ec4e36c1c5be1356f2a8ffefa2aef1a3ca0664e2b91922e3d80678586993d0b3",
+      "excerpt": "Главные новости к этому часу: ▪️РФ заявила протест Японии из-за планов размещения ракет на Хоккайдо. ▪️ВС РФ поразили в Запорожье эстакаду ДнепроГЭС. ▪️Контактов с Трампом в графике Путина до конца года пока нет, сообщил ТАСС Песков. ▪️РФ выработает меры при появлении новых угроз от Японии, заявил Шойгу. ▪️Киев продолжил ведение \"транспортной войны\" против РФ, заявил Мирошник ТАСС. ▪️ Мария Захарова пошутила, что постоянное отсутствие Зеленского на Украине связано с его \"плотным гастрольным графиком\". ▪️Дмитриев назвал историческим избрание члена АдГ главой германского региона. ▪️Улетевший из России спецборт США приземлился в Лондоне, сообщили ТАСС в аэропорту Лутон. ▪️Минпросвещения проведет обсуждение изменений в итоговом сочинении. ▪️Осужденный в РФ топ-менеджер The Walt Disney Company просит о помиловании. ▪️Адвокаты сестер Хачатурян рассказали, как их отец издевался над девочками. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "placeNames": [
+        "Запорожье",
+        "Днепр"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/tass_agency/409601",
+      "platform": "telegram",
+      "channel": "tass_agency",
+      "postedAt": "2026-12-08T16:34:01Z",
+      "retrievedAt": "2026-12-08T19:03:43Z",
+      "contentHash": "sha256:27335ec2bc6661c67d458633380aca148aef0538a12517dbed914166db3cc38a",
+      "excerpt": "Суд дал топ-менеджеру The Walt Disney Company Датерао Джугала Судхира 2,5 года колонии за попытку провезти мармелад с наркотиками в аэропорту Шереметьево, сообщили ТАСС в объединенной пресс-службе судов Московской области. Осужденный прилетел в РФ из Катара…Топ-менеджер The Walt Disney Company Датерао Джугал Судхир, осужденный на 2,5 года за попытку провезти наркотики в Шереметьево, подал прошение о помиловании на имя Путина. Об этом ТАСС сообщил его общественный защитник Шальденбранд.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n467rsubsp2z",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-08T16:00:04Z",
+      "retrievedAt": "2026-12-08T19:03:43Z",
+      "contentHash": "sha256:778d038ea422ef9d80cb23f2834caaf3e2e0aebd9d8e00b207929f86c88fccc1",
+      "excerpt": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue.",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "nothing matched",
+        "read": 12,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "collected",
+        "read": 20,
+        "matched": 4,
+        "collected": 3
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}
