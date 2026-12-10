@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-10T2331Z-armed-conflict",
+  "collectedAt": "2026-12-10T23:31:10Z",
+  "brief": {
+    "id": "armed-conflict",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "8a72ec91"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20998",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T16:54:07Z",
+      "retrievedAt": "2026-12-10T23:31:10Z",
+      "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
+      "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
+      "placeNames": [
+        "Kharkiv"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20995",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T15:22:01Z",
+      "retrievedAt": "2026-12-10T23:31:10Z",
+      "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
+      "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
+      "placeNames": [
+        "Zaporizhzhia"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/tass_agency/410266",
+      "platform": "telegram",
+      "channel": "tass_agency",
+      "postedAt": "2026-12-10T22:28:56Z",
+      "retrievedAt": "2026-12-10T23:31:10Z",
+      "contentHash": "sha256:e1339591c25c1ecae43be172c1864fe2359c4c1fbae071b95ba1fcc8bc73ae0f",
+      "excerpt": "❗️ВС РФ взяли под контроль Зеленую Долину в Днепропетровской области, сообщили в Минобороны.Контроль над Зеленой Долиной позволит ВС РФ увеличить буферную зону и развить наступление на город Запорожье. Об этом ТАСС сообщил военный эксперт Андрей Марочко. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "placeNames": [
+        "Днепропетровск",
+        "Запорожье",
+        "Днепр"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4cxithmdx2f",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-10T13:15:12Z",
+      "retrievedAt": "2026-12-10T23:31:10Z",
+      "contentHash": "sha256:c33f722410ec1d696aa1fb978aa9f8d3bf9b10a2740c3321b8dad961905b9e3f",
+      "excerpt": "Exclusive: AP found traces of a massacre on a rare trip to Sudan’s Darfur and spoke with the paramilitary chief who denied personal responsibility for atrocities blamed on his troops.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4cmm2fztf25",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-10T10:00:09Z",
+      "retrievedAt": "2026-12-10T23:31:10Z",
+      "contentHash": "sha256:d4d6b131723247af750b292e4db10548efbfac4de74249f3cc69ba3448ea1acb",
+      "excerpt": "Lebanon’s government and Hezbollah are in their most intense power struggle in nearly two decades, with Hezbollah supporters blocking roads in Beirut and beyond. The Lebanese state is attempting to assert control over the militant group, whose leaders believe its very existence is threatened.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4cfdh4nul26",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-10T07:50:04Z",
+      "retrievedAt": "2026-12-10T23:31:10Z",
+      "contentHash": "sha256:e2315bae37a37171ec8880b49622eb0474bc64dd0e3b3939658c4d0084fdbeda",
+      "excerpt": "On a rare trip to Sudan’s Darfur, The Associated Press spoke to a massacre survivor who recounted being ordered to hide signs of mass burials and the paramilitary chief whose forces are accused of the atrocities.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n4cfvf5yzb24",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-10T08:00:06Z",
+      "retrievedAt": "2026-12-10T23:31:10Z",
+      "contentHash": "sha256:45ccbc8a82ce7d6ca09c19d4d6b87bb1c90908047aa26f000cc855eeef6b2f98",
+      "excerpt": "Storms claim more victims as they batter Gaza’s displaced population https://aje.news/asoi3n",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n4c3ti3qhy2v",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-10T05:00:04Z",
+      "retrievedAt": "2026-12-10T23:31:10Z",
+      "contentHash": "sha256:5db2cdfe60467489965fdb16475dc82ee5c85833bad02acf55093b85cc5551cd",
+      "excerpt": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
+      "placeNames": [
+        "Sanaa"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n4actxeyi22j",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-09T12:00:17Z",
+      "retrievedAt": "2026-12-10T23:31:10Z",
+      "contentHash": "sha256:398926edecaf5d7fb5f886167c3d6e93b4d9066d2cc051af6922d8210d219681",
+      "excerpt": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary n.pr/4fjfkEC",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "collected",
+        "read": 12,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "collected",
+        "read": 20,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 3,
+        "collected": 3
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}
