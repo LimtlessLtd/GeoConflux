@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-11-13T1453Z-armed-conflict",
-  "collectedAt": "2026-11-13T14:53:55Z",
+  "bundleId": "2026-12-12T2243Z-armed-conflict",
+  "collectedAt": "2026-12-12T22:43:02Z",
   "brief": {
     "id": "armed-conflict",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "d0988ebb"
+    "runId": "d6b62047"
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T16:54:07Z",
-      "retrievedAt": "2026-11-13T14:53:55Z",
+      "retrievedAt": "2026-12-12T22:43:02Z",
       "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
       "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
       "placeNames": [
@@ -31,7 +31,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T15:22:01Z",
-      "retrievedAt": "2026-11-13T14:53:55Z",
+      "retrievedAt": "2026-12-12T22:43:02Z",
       "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
       "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
       "placeNames": [
@@ -41,25 +41,49 @@
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n26tefnqta2c",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4ibo2kqps2d",
       "platform": "bluesky",
-      "channel": "aljazeera.com",
-      "postedAt": "2026-11-13T11:00:06Z",
-      "retrievedAt": "2026-11-13T14:53:55Z",
-      "contentHash": "sha256:8a088c860eb27ac443a2df46d074064e34bb8cc674e6eb6ea29cf27f87b57bba",
-      "excerpt": "Russia and Ukraine continue attacks as US efforts to broker a ceasefire struggle to make progress.",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-12T16:00:23Z",
+      "retrievedAt": "2026-12-12T22:43:02Z",
+      "contentHash": "sha256:ded1663791587b8298adb40cf2ef86251be667be674fa9425420431031052a9e",
+      "excerpt": "In a rare interview, Sudan’s paramilitary chief denies personal responsibility for one of the deadliest episodes of the country’s war.",
       "placeNames": [],
       "relatedTo": []
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n26jcjydhp25",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4fxvdxzis2h",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-11T18:00:11Z",
+      "retrievedAt": "2026-12-12T22:43:02Z",
+      "contentHash": "sha256:35d670cd1368a00cf557998953c62df5d4f9debbfabcc081431e60b6b02c8f71",
+      "excerpt": "In December 2006, Mexican President Felipe Calderón launched a military offensive against drug cartels, marking the start of Mexico's \"war on drugs.\"Twenty years later, President Claudia Sheinbaum is taking on cartels, but faces a complex criminal web that seems increasingly impossible to unravel.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n4i2wxcqms2z",
       "platform": "bluesky",
       "channel": "aljazeera.com",
-      "postedAt": "2026-11-13T08:00:06Z",
-      "retrievedAt": "2026-11-13T14:53:55Z",
-      "contentHash": "sha256:fae2efa1c3078ceed9bbe7088cf3882a55b6df798eb14dbc759051986983e601",
-      "excerpt": "Burkina Faso’s rival armed groups turn on each other as state loses ground https://aje.news/9cqlzi",
+      "postedAt": "2026-12-12T14:00:06Z",
+      "retrievedAt": "2026-12-12T22:43:02Z",
+      "contentHash": "sha256:60ef3b8efaf33b6934af62dc9e70d1960cf116ee6036cedf424d735a07835fd9",
+      "excerpt": "Russia, Ukraine agree holiday ceasefire: Will it hold? https://aje.news/ju0khn",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n4hnjs6xef2q",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-12T10:00:05Z",
+      "retrievedAt": "2026-12-12T22:43:02Z",
+      "contentHash": "sha256:3240c18c1cf4366f8a1ed7e997f650519849c421775a0e232a4793fe6d5473dd",
+      "excerpt": "Government forces say they have repelled attacks on several fronts as the siege of the city enters its 70th day.",
       "placeNames": [],
       "relatedTo": []
     }
@@ -83,7 +107,7 @@
       {
         "channel": "telegram/tass_agency",
         "outcome": "nothing matched",
-        "read": 19,
+        "read": 17,
         "matched": 0,
         "collected": 0
       },
@@ -96,10 +120,10 @@
       },
       {
         "channel": "bluesky/apnews.com",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 2,
+        "collected": 2
       },
       {
         "channel": "bluesky/afp.com",
