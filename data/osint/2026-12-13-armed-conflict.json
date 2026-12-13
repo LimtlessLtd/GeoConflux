@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-11-14T1347Z-armed-conflict",
-  "collectedAt": "2026-11-14T13:47:12Z",
+  "bundleId": "2026-12-13T2214Z-armed-conflict",
+  "collectedAt": "2026-12-13T22:14:39Z",
   "brief": {
     "id": "armed-conflict",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "211175c3"
+    "runId": "a2c7c574"
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T16:54:07Z",
-      "retrievedAt": "2026-11-14T13:47:12Z",
+      "retrievedAt": "2026-12-13T22:14:39Z",
       "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
       "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
       "placeNames": [
@@ -31,7 +31,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T15:22:01Z",
-      "retrievedAt": "2026-11-14T13:47:12Z",
+      "retrievedAt": "2026-12-13T22:14:39Z",
       "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
       "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
       "placeNames": [
@@ -41,13 +41,37 @@
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n2azrfy5qv27",
+      "url": "https://bsky.app/profile/reuters.com/post/3n4kvzmbphd26",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-13T17:10:05Z",
+      "retrievedAt": "2026-12-13T22:14:39Z",
+      "contentHash": "sha256:3eb3044c13b03836e3929990f156ddc3b34680ed12abe710068149f2ac702a42",
+      "excerpt": "Armed clashes disrupt MSF operations at Congo displacement camp reut.rs/4AN6zv4",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4ibo2kqps2d",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-12T16:00:23Z",
+      "retrievedAt": "2026-12-13T22:14:39Z",
+      "contentHash": "sha256:ded1663791587b8298adb40cf2ef86251be667be674fa9425420431031052a9e",
+      "excerpt": "In a rare interview, Sudan’s paramilitary chief denies personal responsibility for one of the deadliest episodes of the country’s war.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n4kyt2mckr2z",
       "platform": "bluesky",
       "channel": "aljazeera.com",
-      "postedAt": "2026-11-14T08:00:04Z",
-      "retrievedAt": "2026-11-14T13:47:12Z",
-      "contentHash": "sha256:9b52c65964ded998ea25db4164005d5eec6b5b837b601035efe209afb1c8f63a",
-      "excerpt": "Siege fuels disease fears in Yemen’s Taiz https://aje.news/nz3rho",
+      "postedAt": "2026-12-13T18:00:07Z",
+      "retrievedAt": "2026-12-13T22:14:39Z",
+      "contentHash": "sha256:48233ab0aab61a539494f1528d7a9dceed1bf122f75f75419da591d9d03f7efa",
+      "excerpt": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire' https://aje.news/y2zhb3",
       "placeNames": [],
       "relatedTo": []
     }
@@ -71,23 +95,23 @@
       {
         "channel": "telegram/tass_agency",
         "outcome": "nothing matched",
-        "read": 14,
+        "read": 20,
         "matched": 0,
         "collected": 0
       },
       {
         "channel": "bluesky/reuters.com",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 1,
+        "collected": 1
       },
       {
         "channel": "bluesky/apnews.com",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 1,
+        "collected": 1
       },
       {
         "channel": "bluesky/afp.com",

@@ -1,37 +1,25 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-11-14T1347Z-maritime-chokepoints",
-  "collectedAt": "2026-11-14T13:47:50Z",
+  "bundleId": "2026-12-13T2215Z-maritime-chokepoints",
+  "collectedAt": "2026-12-13T22:15:17Z",
   "brief": {
     "id": "maritime-chokepoints",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "6d36bc5b"
+    "runId": "b0b6bd98"
   },
   "items": [
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/apnews.com/post/3n2a3hvdzou2w",
+      "url": "https://bsky.app/profile/reuters.com/post/3n4krboipih22",
       "platform": "bluesky",
-      "channel": "apnews.com",
-      "postedAt": "2026-11-13T22:57:53Z",
-      "retrievedAt": "2026-11-14T13:47:50Z",
-      "contentHash": "sha256:25b2d9b11fe1e9087b48b4efa3374f79f25804ba99ad3421cf8f0cadc1698575",
-      "excerpt": "Over 30 people were hospitalized after a tanker in New Orleans “lost control” and hit a docked cruise ship, mayor says.",
-      "placeNames": [],
-      "relatedTo": []
-    },
-    {
-      "kind": "userGenerated",
-      "url": "https://bsky.app/profile/apnews.com/post/3n27tu5hf7j2s",
-      "platform": "bluesky",
-      "channel": "apnews.com",
-      "postedAt": "2026-11-13T20:41:34Z",
-      "retrievedAt": "2026-11-14T13:47:50Z",
-      "contentHash": "sha256:1f6779b6f663c48fd12cec1f16efeeec2939a26655634f1dcc411a6458fd5742",
-      "excerpt": "A tanker struck a New Orleans river cruise with 129 passengers on board, partially submerging the boat. Rescues were underway on the Mississippi River, officials say.",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-13T15:45:07Z",
+      "retrievedAt": "2026-12-13T22:15:17Z",
+      "contentHash": "sha256:b89b6d9c0cbe14482e1623037fdc00c7f4f27d7b5c8ad5a2e647512816bb5dc2",
+      "excerpt": "Iran says five tankers hit naval mines in Strait of Hormuz reut.rs/4BqYSKP",
       "placeNames": [],
       "relatedTo": []
     }
@@ -60,23 +48,23 @@
       {
         "channel": "telegram/tass_agency",
         "outcome": "nothing matched",
-        "read": 14,
+        "read": 20,
         "matched": 0,
         "collected": 0
       },
       {
         "channel": "bluesky/reuters.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/apnews.com",
         "outcome": "nothing matched",
         "read": 40,
         "matched": 0,
         "collected": 0
-      },
-      {
-        "channel": "bluesky/apnews.com",
-        "outcome": "collected",
-        "read": 40,
-        "matched": 2,
-        "collected": 2
       },
       {
         "channel": "bluesky/afp.com",
