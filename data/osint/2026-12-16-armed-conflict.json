@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-12-16T0238Z-armed-conflict",
-  "collectedAt": "2026-12-16T02:38:41Z",
+  "bundleId": "2026-12-16T1734Z-armed-conflict",
+  "collectedAt": "2026-12-16T17:34:19Z",
   "brief": {
     "id": "armed-conflict",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "5ec8998c"
+    "runId": "0ca0ba3d"
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T16:54:07Z",
-      "retrievedAt": "2026-12-16T02:38:41Z",
+      "retrievedAt": "2026-12-16T17:34:19Z",
       "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
       "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
       "placeNames": [
@@ -31,7 +31,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T15:22:01Z",
-      "retrievedAt": "2026-12-16T02:38:41Z",
+      "retrievedAt": "2026-12-16T17:34:19Z",
       "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
       "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
       "placeNames": [
@@ -41,49 +41,37 @@
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/apnews.com/post/3n4pj3takfv2a",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4sfomvae42j",
       "platform": "bluesky",
       "channel": "apnews.com",
-      "postedAt": "2026-12-15T13:02:00Z",
-      "retrievedAt": "2026-12-16T02:38:41Z",
-      "contentHash": "sha256:427589b57cb2183f14ef47f01c6fa851bd8c50b9e8bbe8b16dcbaa7a0cda8e6c",
-      "excerpt": "A military drone strike hit a paramilitary camp in Sudan’s western region of Darfur and killed at least 160 fighters, Sudanese officials said.",
+      "postedAt": "2026-12-16T16:38:55Z",
+      "retrievedAt": "2026-12-16T17:34:19Z",
+      "contentHash": "sha256:2a26d673ea35af169f2b68059615e88bc4272d4b29cbd2f8fdc4ae5a43b70e6a",
+      "excerpt": "Israeli artillery fire in Syria inadvertently struck a United Nations facility, the military said, adding that it deployed soldiers to help evacuate the injured. Syria’s Foreign Ministry said two people were killed in the strike, calling it an “escalation” that threatens regional stability.",
       "placeNames": [],
       "relatedTo": []
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/apnews.com/post/3n4ozmqfrlw2a",
-      "platform": "bluesky",
-      "channel": "apnews.com",
-      "postedAt": "2026-12-15T08:25:07Z",
-      "retrievedAt": "2026-12-16T02:38:41Z",
-      "contentHash": "sha256:deb57e878e6cb4319b03505c20bc9173fa794164cb9beff01d24c9cfe8a2a3ba",
-      "excerpt": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area.",
-      "placeNames": [],
-      "relatedTo": []
-    },
-    {
-      "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n4q6rr3lm42e",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n4rxrnwude2k",
       "platform": "bluesky",
       "channel": "aljazeera.com",
-      "postedAt": "2026-12-15T19:30:04Z",
-      "retrievedAt": "2026-12-16T02:38:41Z",
-      "contentHash": "sha256:ea2e0d381a8eb8dddcd1c5493599c2566311a24475aea8acf46c00617b9e11f6",
-      "excerpt": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
+      "postedAt": "2026-12-16T12:30:04Z",
+      "retrievedAt": "2026-12-16T17:34:19Z",
+      "contentHash": "sha256:1193a8a54ce8cc58096bcbd737ee1c485dca5abf9d35ac32f4d1f3186c4b0d0b",
+      "excerpt": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
       "placeNames": [],
       "relatedTo": []
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n4p5avrmqo2k",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n4rdnxlb3f2s",
       "platform": "bluesky",
       "channel": "aljazeera.com",
-      "postedAt": "2026-12-15T09:30:05Z",
-      "retrievedAt": "2026-12-16T02:38:41Z",
-      "contentHash": "sha256:c30c1369d05aee2ed1de80221538df2f7a9a36fe1e2792dfbdd9d5a69312b25e",
-      "excerpt": "Temperatures dip below freezing in Gansu, intensifying struggles for displaced families after Monday’s deadly quake.",
+      "postedAt": "2026-12-16T06:30:05Z",
+      "retrievedAt": "2026-12-16T17:34:19Z",
+      "contentHash": "sha256:d0135199361153203176e6d739b684f7c29e76f98778f920489e9f998e5d2141",
+      "excerpt": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive https://aje.news/g13hzc",
       "placeNames": [],
       "relatedTo": []
     }
@@ -107,7 +95,7 @@
       {
         "channel": "telegram/tass_agency",
         "outcome": "nothing matched",
-        "read": 16,
+        "read": 20,
         "matched": 0,
         "collected": 0
       },
@@ -122,8 +110,8 @@
         "channel": "bluesky/apnews.com",
         "outcome": "collected",
         "read": 40,
-        "matched": 2,
-        "collected": 2
+        "matched": 1,
+        "collected": 1
       },
       {
         "channel": "bluesky/afp.com",

@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-12-16T0239Z-maritime-chokepoints",
-  "collectedAt": "2026-12-16T02:39:15Z",
+  "bundleId": "2026-12-16T1734Z-maritime-chokepoints",
+  "collectedAt": "2026-12-16T17:34:56Z",
   "brief": {
     "id": "maritime-chokepoints",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "1a7c5d7f"
+    "runId": "0db1bd5a"
   },
   "items": [
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n4p3la72y22g",
+      "url": "https://bsky.app/profile/reuters.com/post/3n4siky3hts2s",
       "platform": "bluesky",
-      "channel": "aljazeera.com",
-      "postedAt": "2026-12-15T09:00:04Z",
-      "retrievedAt": "2026-12-16T02:39:15Z",
-      "contentHash": "sha256:08b995fa818b78cf610d7c1ac780a38c61fac2a3aa127cc4f2acdd35e6533b8c",
-      "excerpt": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz https://aje.news/1jpjh9",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-16T17:30:34Z",
+      "retrievedAt": "2026-12-16T17:34:56Z",
+      "contentHash": "sha256:f4059f57fc7d7f0afe2cf0ae81953421a4e05deee8674e6e2de7ac507e25091b",
+      "excerpt": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say reut.rs/4jVroNN",
       "placeNames": [],
       "relatedTo": []
     }
@@ -48,16 +48,16 @@
       {
         "channel": "telegram/tass_agency",
         "outcome": "nothing matched",
-        "read": 16,
+        "read": 20,
         "matched": 0,
         "collected": 0
       },
       {
         "channel": "bluesky/reuters.com",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 1,
+        "collected": 1
       },
       {
         "channel": "bluesky/apnews.com",
@@ -75,10 +75,10 @@
       },
       {
         "channel": "bluesky/aljazeera.com",
-        "outcome": "collected",
+        "outcome": "nothing matched",
         "read": 40,
-        "matched": 1,
-        "collected": 1
+        "matched": 0,
+        "collected": 0
       },
       {
         "channel": "bluesky/npr.org",
