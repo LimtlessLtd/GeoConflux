@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-11-16T1624Z-armed-conflict",
-  "collectedAt": "2026-11-16T16:24:08Z",
+  "bundleId": "2026-12-16T0238Z-armed-conflict",
+  "collectedAt": "2026-12-16T02:38:41Z",
   "brief": {
     "id": "armed-conflict",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "f62a3b3d"
+    "runId": "5ec8998c"
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T16:54:07Z",
-      "retrievedAt": "2026-11-16T16:24:08Z",
+      "retrievedAt": "2026-12-16T02:38:41Z",
       "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
       "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
       "placeNames": [
@@ -31,12 +31,60 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T15:22:01Z",
-      "retrievedAt": "2026-11-16T16:24:08Z",
+      "retrievedAt": "2026-12-16T02:38:41Z",
       "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
       "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
       "placeNames": [
         "Zaporizhzhia"
       ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4pj3takfv2a",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-15T13:02:00Z",
+      "retrievedAt": "2026-12-16T02:38:41Z",
+      "contentHash": "sha256:427589b57cb2183f14ef47f01c6fa851bd8c50b9e8bbe8b16dcbaa7a0cda8e6c",
+      "excerpt": "A military drone strike hit a paramilitary camp in Sudan’s western region of Darfur and killed at least 160 fighters, Sudanese officials said.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n4ozmqfrlw2a",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-15T08:25:07Z",
+      "retrievedAt": "2026-12-16T02:38:41Z",
+      "contentHash": "sha256:deb57e878e6cb4319b03505c20bc9173fa794164cb9beff01d24c9cfe8a2a3ba",
+      "excerpt": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n4q6rr3lm42e",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-15T19:30:04Z",
+      "retrievedAt": "2026-12-16T02:38:41Z",
+      "contentHash": "sha256:ea2e0d381a8eb8dddcd1c5493599c2566311a24475aea8acf46c00617b9e11f6",
+      "excerpt": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n4p5avrmqo2k",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-15T09:30:05Z",
+      "retrievedAt": "2026-12-16T02:38:41Z",
+      "contentHash": "sha256:c30c1369d05aee2ed1de80221538df2f7a9a36fe1e2792dfbdd9d5a69312b25e",
+      "excerpt": "Temperatures dip below freezing in Gansu, intensifying struggles for displaced families after Monday’s deadly quake.",
+      "placeNames": [],
       "relatedTo": []
     }
   ],
@@ -59,7 +107,7 @@
       {
         "channel": "telegram/tass_agency",
         "outcome": "nothing matched",
-        "read": 20,
+        "read": 16,
         "matched": 0,
         "collected": 0
       },
@@ -72,10 +120,10 @@
       },
       {
         "channel": "bluesky/apnews.com",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 2,
+        "collected": 2
       },
       {
         "channel": "bluesky/afp.com",
@@ -86,10 +134,10 @@
       },
       {
         "channel": "bluesky/aljazeera.com",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 2,
+        "collected": 2
       },
       {
         "channel": "bluesky/npr.org",
