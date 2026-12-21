@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "bundleId": "2026-11-20T1544Z-armed-conflict",
-  "collectedAt": "2026-11-20T15:44:56Z",
+  "bundleId": "2026-12-21T1612Z-armed-conflict",
+  "collectedAt": "2026-12-21T16:12:22Z",
   "brief": {
     "id": "armed-conflict",
     "revision": 2
   },
   "collector": {
     "role": "agent",
-    "runId": "b04b9399"
+    "runId": "fb1cb4be"
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T16:54:07Z",
-      "retrievedAt": "2026-11-20T15:44:56Z",
+      "retrievedAt": "2026-12-21T16:12:22Z",
       "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
       "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
       "placeNames": [
@@ -31,7 +31,7 @@
       "platform": "telegram",
       "channel": "ukrainenowenglish",
       "postedAt": "2022-10-23T15:22:01Z",
-      "retrievedAt": "2026-11-20T15:44:56Z",
+      "retrievedAt": "2026-12-21T16:12:22Z",
       "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
       "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
       "placeNames": [
@@ -41,49 +41,49 @@
     },
     {
       "kind": "userGenerated",
-      "url": "https://t.me/tass_agency/406863",
-      "platform": "telegram",
-      "channel": "tass_agency",
-      "postedAt": "2026-11-20T13:53:01Z",
-      "retrievedAt": "2026-11-20T15:44:56Z",
-      "contentHash": "sha256:27a62318b5101a481696f38eabfe590f59ec5516bdc55dc21971cb77ff2d5f3f",
-      "excerpt": "Великобритания проводит наступательные операции в киберпространстве против России, Китая, Ирана и КНДР, сообщил телеканалу Sky News глава командования киберопераций и спецопераций британских ВС генерал Роберт Магауэн. Посольство РФ последовательно отвергало все обвинения Лондона в якобы враждебной деятельности, не раз указывая на то, что Москва не представляет никакой угрозы для Соединенного Королевства, в том числе в киберсфере.",
-      "placeNames": [],
-      "relatedTo": []
-    },
-    {
-      "kind": "userGenerated",
-      "url": "https://bsky.app/profile/reuters.com/post/3n2qkk72ngv2s",
+      "url": "https://bsky.app/profile/reuters.com/post/3n56uh5qbfr2q",
       "platform": "bluesky",
       "channel": "reuters.com",
-      "postedAt": "2026-11-20T12:10:12Z",
-      "retrievedAt": "2026-11-20T15:44:56Z",
-      "contentHash": "sha256:3c0672e06cc7804216e0dbd49371d2b02dc3f37f94f24b644be38aef729fd7c1",
-      "excerpt": "More Russian regions limit fuel sales as Ukrainian drone strikes hit refinery output reut.rs/4tdt49p",
+      "postedAt": "2026-12-21T15:35:07Z",
+      "retrievedAt": "2026-12-21T16:12:22Z",
+      "contentHash": "sha256:54f758278ff5a3184e0b4c6240831ebf8d42ade356f70478632f1c1132ab61f6",
+      "excerpt": "Rwanda-backed rebels renew push towards strategic city in eastern Congo reut.rs/3WM6yst",
       "placeNames": [],
       "relatedTo": []
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n2p6fepb352s",
+      "url": "https://bsky.app/profile/afp.com/post/3n56pquqi7p2n",
+      "platform": "bluesky",
+      "channel": "afp.com",
+      "postedAt": "2026-12-21T14:11:05Z",
+      "retrievedAt": "2026-12-21T16:12:22Z",
+      "contentHash": "sha256:36fe08c2ac147ca18e282849193084cb9e0002f1a8346ec9573f28a6fd90f181",
+      "excerpt": "🇵🇸 Face à des pénuries de carburant et de matériel, des Palestiniens déplacés allument de petits feux à l'aide de plastique à l'intérieur de leurs tentes délabrées à Deir el-Balah, dans le centre de Gaza, cherchant à se réchauffer alors que le froid hivernal s'installe ⤵️",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n54r4eisia22",
       "platform": "bluesky",
       "channel": "aljazeera.com",
-      "postedAt": "2026-11-19T23:00:06Z",
-      "retrievedAt": "2026-11-20T15:44:56Z",
-      "contentHash": "sha256:5a35cc021253178c23bef8388734cd160747eaae76c72dfbcc809b15ed350ac1",
-      "excerpt": "Palestinians in Gaza face new displacement after Israeli army operation https://aje.news/6ki4z3",
+      "postedAt": "2026-12-20T19:30:04Z",
+      "retrievedAt": "2026-12-21T16:12:22Z",
+      "contentHash": "sha256:e0fd1470aaafe9a66786fd747de2fbabe560cb603a8b46abf2f18f6bce0fed72",
+      "excerpt": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
       "placeNames": [],
       "relatedTo": []
     },
     {
       "kind": "userGenerated",
-      "url": "https://bsky.app/profile/npr.org/post/3n2o5caut4j2p",
+      "url": "https://bsky.app/profile/npr.org/post/3n54auahltk2r",
       "platform": "bluesky",
       "channel": "npr.org",
-      "postedAt": "2026-11-19T13:07:48Z",
-      "retrievedAt": "2026-11-20T15:44:56Z",
-      "contentHash": "sha256:91ec467f1adda52e135c200fe47e11d3e737f527da9c4e9ebf44afa70178f7c9",
-      "excerpt": "The International Court of Justice found that Myanmar security forces \"acted with genocidal intent\" against the Rohingya during the 2017 military operations in the northern Rakhine State. n.pr/3XilluO",
+      "postedAt": "2026-12-20T14:39:12Z",
+      "retrievedAt": "2026-12-21T16:12:22Z",
+      "contentHash": "sha256:650df6cbf95e9bce4c96bbf3842bfa5cae4ac43313ea81651983ff5637244319",
+      "excerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies. n.pr/4u9wqL1",
       "placeNames": [],
       "relatedTo": []
     }
@@ -106,10 +106,10 @@
       },
       {
         "channel": "telegram/tass_agency",
-        "outcome": "collected",
-        "read": 20,
-        "matched": 1,
-        "collected": 1
+        "outcome": "nothing matched",
+        "read": 16,
+        "matched": 0,
+        "collected": 0
       },
       {
         "channel": "bluesky/reuters.com",
@@ -127,10 +127,10 @@
       },
       {
         "channel": "bluesky/afp.com",
-        "outcome": "nothing matched",
+        "outcome": "collected",
         "read": 40,
-        "matched": 0,
-        "collected": 0
+        "matched": 1,
+        "collected": 1
       },
       {
         "channel": "bluesky/aljazeera.com",
