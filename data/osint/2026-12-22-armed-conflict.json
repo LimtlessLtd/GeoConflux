@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-22T1436Z-armed-conflict",
+  "collectedAt": "2026-12-22T14:36:58Z",
+  "brief": {
+    "id": "armed-conflict",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "3e01b09f"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20998",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T16:54:07Z",
+      "retrievedAt": "2026-12-22T14:36:58Z",
+      "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
+      "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
+      "placeNames": [
+        "Kharkiv"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20995",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T15:22:01Z",
+      "retrievedAt": "2026-12-22T14:36:58Z",
+      "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
+      "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
+      "placeNames": [
+        "Zaporizhzhia"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n5apjuyl532h",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-22T09:12:29Z",
+      "retrievedAt": "2026-12-22T14:36:58Z",
+      "contentHash": "sha256:2550717c3ac2852ed4e87890c9810add8413e2d3988b242e3417e286d63b0981",
+      "excerpt": "A Ukrainian craftsman is keeping the tradition of handmade Christmas stars alive in his workshop near Lviv. His intricate creations bring a piece of home to Ukrainians living abroad and even provide a festive boost to soldiers on the front lines.",
+      "placeNames": [
+        "Lviv"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/afp.com/post/3n56pquqi7p2n",
+      "platform": "bluesky",
+      "channel": "afp.com",
+      "postedAt": "2026-12-21T14:11:05Z",
+      "retrievedAt": "2026-12-22T14:36:58Z",
+      "contentHash": "sha256:36fe08c2ac147ca18e282849193084cb9e0002f1a8346ec9573f28a6fd90f181",
+      "excerpt": "🇵🇸 Face à des pénuries de carburant et de matériel, des Palestiniens déplacés allument de petits feux à l'aide de plastique à l'intérieur de leurs tentes délabrées à Deir el-Balah, dans le centre de Gaza, cherchant à se réchauffer alors que le froid hivernal s'installe ⤵️",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5avkbltqn2k",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-22T11:00:05Z",
+      "retrievedAt": "2026-12-22T14:36:58Z",
+      "contentHash": "sha256:0dc4829a462f704f2f6ed453709238824a1a0dc0176bb596fce1437c126f0da5",
+      "excerpt": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+      "placeNames": [
+        "Uman"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n57xia3q762n",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-22T02:02:04Z",
+      "retrievedAt": "2026-12-22T14:36:58Z",
+      "contentHash": "sha256:451547a47bef599916b367632c13e92d704e3c93be55522f1f618dac72e85700",
+      "excerpt": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n54auahltk2r",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-20T14:39:12Z",
+      "retrievedAt": "2026-12-22T14:36:58Z",
+      "contentHash": "sha256:650df6cbf95e9bce4c96bbf3842bfa5cae4ac43313ea81651983ff5637244319",
+      "excerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies. n.pr/4u9wqL1",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "collected",
+        "read": 12,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "nothing matched",
+        "read": 20,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}

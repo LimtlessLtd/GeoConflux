@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-22T1437Z-maritime-chokepoints",
+  "collectedAt": "2026-12-22T14:37:36Z",
+  "brief": {
+    "id": "maritime-chokepoints",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "d4db1b92"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5b3gcevbt2p",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-22T12:45:14Z",
+      "retrievedAt": "2026-12-22T14:37:36Z",
+      "contentHash": "sha256:19adebcdffcd5056a8b67f6832022f61a3baf8bd0d47eaddbc5d1318119cf1dc",
+      "excerpt": "Oil tanker hit in Iraqi port, officials say no major damage or reported injuries reut.rs/4ual89B",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5azqjcigd24",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-22T12:15:09Z",
+      "retrievedAt": "2026-12-22T14:37:36Z",
+      "contentHash": "sha256:dfe0bc883bbf05ba4f9c352a269d862bc606bce0dfdec1fa4900a25e98bd6caf",
+      "excerpt": "Most Gulf bourses in red as investors grow wary of maritime risks, Saudi-Houthi conflict reut.rs/4krbCLQ",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "nothing matched",
+        "read": 12,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "nothing matched",
+        "read": 20,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}
