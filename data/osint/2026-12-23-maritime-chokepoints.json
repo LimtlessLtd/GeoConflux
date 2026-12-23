@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-23T1420Z-maritime-chokepoints",
+  "collectedAt": "2026-12-23T14:20:47Z",
+  "brief": {
+    "id": "maritime-chokepoints",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "b4339692"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5dqvzaswd2q",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-23T14:15:09Z",
+      "retrievedAt": "2026-12-23T14:20:47Z",
+      "contentHash": "sha256:656b1cff3cda46836b498092af96834a5ea7dce1991696009ce8358db62a64f1",
+      "excerpt": "Qatar's Nakilat assesses damage after an LNG tanker was hit in Gulf reut.rs/4afxAvo",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n5dqs5qkkn2j",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-23T14:13:00Z",
+      "retrievedAt": "2026-12-23T14:20:47Z",
+      "contentHash": "sha256:a2b5b5727fcfa5be137684b9a3221d0a59c5ec275aead81bb7a4cce501bc018b",
+      "excerpt": "Ukrainian engineers have built full-scale replicas of sections of the Kerch Bridge, one of Russia's most important links to occupied Crimea and a powerful symbol of the Kremlin's control of the peninsula, which it illegally annexed from its neighbhor.",
+      "placeNames": [
+        "Kerch"
+      ],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "nothing matched",
+        "read": 12,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "nothing matched",
+        "read": 20,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}

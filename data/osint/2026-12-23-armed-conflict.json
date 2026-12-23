@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-23T1420Z-armed-conflict",
+  "collectedAt": "2026-12-23T14:20:08Z",
+  "brief": {
+    "id": "armed-conflict",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "1eb674f1"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20998",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T16:54:07Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
+      "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
+      "placeNames": [
+        "Kharkiv"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20995",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T15:22:01Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
+      "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
+      "placeNames": [
+        "Zaporizhzhia"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/tass_agency/412375",
+      "platform": "telegram",
+      "channel": "tass_agency",
+      "postedAt": "2026-12-23T14:01:01Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:0a44334fcd22637250700788e2c336aacdca8c788615805c787ef002b90c7fad",
+      "excerpt": "Главные новости к этому часу: ▪️При любой попытке ВСУ нарушить рождественское перемирие военные РФ будут реагировать незамедлительно и масштабно. Главное из заявлений Пескова — в материале ТАСС. ▪️Россия продолжит импортировать бензин в январе 2027 года, сообщил Новак. ▪️Алина Загитова объявила о завершении спортивной карьеры. ▪️Помогавший выводить людей из ресторана Butler аниматор получит премию Кеосаяна. ▪️Футболиста Промеса осудили на восемь лет. ▪️ЕК потребует от Сербии пересмотреть решения о выданных с 2021 года россиянам паспортах, сообщило издание Politico. ▪️Экс-губернатора Мурманской области Чибиса оставили в СИЗО, передает корреспондент ТАСС из зала суда. ▪️При ударе ВСУ погибла сотрудница администрации Каховского округа, сообщил Владимир Сальдо. ▪️Маск заявил, что 2027 год будет \"очень странным\". ▪️ГД увеличила лимит оплачиваемого больничного по уходу за ребенком. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/tass_agency/412359",
+      "platform": "telegram",
+      "channel": "tass_agency",
+      "postedAt": "2026-12-23T11:27:41Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:b888ea140ad05af9bb09aa102d7f4cbda2402f9a8240817472687b4bf20ef3d0",
+      "excerpt": "У рождественского перемирия между РФ и Украиной, безусловно, есть шансы на успех, заявил Песков. С российской стороны рождественское перемирие вступит в силу, если Украина также будет придерживаться перемирия, то оно состоится, отметил он. ✔️ Подпишись на…❗️При любой попытке ВСУ нарушить рождественское перемирие военные РФ будут реагировать незамедлительно и масштабно, заявил Песков.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/tass_agency/412358",
+      "platform": "telegram",
+      "channel": "tass_agency",
+      "postedAt": "2026-12-23T11:25:43Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:43d726c39fa612e229c6ee1facd83602702ea8515122916cccb2b0127d108b3b",
+      "excerpt": "Европа вряд ли может быть посредником по Украине, так как активно вовлечена в войну на стороне Киева, заявил Песков. Он также отметил, что договоренности России и Европы по безопасности в любом случае станут составной частью украинского урегулирования.У рождественского перемирия между РФ и Украиной, безусловно, есть шансы на успех, заявил Песков. С российской стороны рождественское перемирие вступит в силу, если Украина также будет придерживаться перемирия, то оно состоится, отметил он. ✔️ Подпишись на ТАСС в \"Максе\"",
+      "placeNames": [
+        "Украинск"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5dld4b6yg2o",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-23T12:35:06Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:73a3c7dc5b8bb259f06fce647be4b7bd6701399c9ba5716a9c5e30381d9eb587",
+      "excerpt": "Myanmar military to stop offensive for two days for Christmas, army-backed leader says reut.rs/4AIyJXh",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n5cquykdpc2t",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-23T04:41:55Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:f90cd527ba84c41cb063d423cfc45f5818f83bda8c4ecfac793ac0f510799d66",
+      "excerpt": "Afghan officials say Pakistan’s military conducted airstrikes on civilian homes in eastern Afghanistan, killing 12 people.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/afp.com/post/3n5df557rvl2q",
+      "platform": "bluesky",
+      "channel": "afp.com",
+      "postedAt": "2026-12-23T10:44:24Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:aeec44a4a4e5f1d30fe2b1a728d3287c153ebf43b8881b55eb763d5fe6103d51",
+      "excerpt": "🇺🇸🇮🇱 Donald Trump a minimisé les chances d'une nouvelle offensive des États-Unis et Israël contre l'Iran après sa première rencontre avec le nouveau Premier ministre israélien, Gadi Eisenkot ⤵️",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/afp.com/post/3n56pquqi7p2n",
+      "platform": "bluesky",
+      "channel": "afp.com",
+      "postedAt": "2026-12-21T14:11:05Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:36fe08c2ac147ca18e282849193084cb9e0002f1a8346ec9573f28a6fd90f181",
+      "excerpt": "🇵🇸 Face à des pénuries de carburant et de matériel, des Palestiniens déplacés allument de petits feux à l'aide de plastique à l'intérieur de leurs tentes délabrées à Deir el-Balah, dans le centre de Gaza, cherchant à se réchauffer alors que le froid hivernal s'installe ⤵️",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5d7clokvz2s",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-23T09:00:04Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:25348edbedc1bba04e3b96c4391c79b2352ecd15869ab11fec1115b04ee2c646",
+      "excerpt": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza https://aje.news/wy7pgp",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5d5mx2o5h2h",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-23T08:30:04Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:0d64d98cac98d3c20e3043501519e346d1cbff48dd997f7ddc9b869da119eb2a",
+      "excerpt": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5chtmtgns2k",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-23T02:00:06Z",
+      "retrievedAt": "2026-12-23T14:20:08Z",
+      "contentHash": "sha256:606a2ec60d128c9137d17c4aa4279700fac19d14f411ef7229d2da1a5b48a591",
+      "excerpt": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire https://aje.news/8cqzgh",
+      "placeNames": [
+        "Zaporizhzhia",
+        "Kyiv"
+      ],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "collected",
+        "read": 12,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "collected",
+        "read": 20,
+        "matched": 3,
+        "collected": 3
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 3,
+        "collected": 3
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}
