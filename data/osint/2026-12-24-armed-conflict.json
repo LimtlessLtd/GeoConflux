@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-24T1420Z-armed-conflict",
+  "collectedAt": "2026-12-24T14:20:43Z",
+  "brief": {
+    "id": "armed-conflict",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "014b5194"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20998",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T16:54:07Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
+      "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
+      "placeNames": [
+        "Kharkiv"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20995",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T15:22:01Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
+      "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
+      "placeNames": [
+        "Zaporizhzhia"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/tass_agency/412537",
+      "platform": "telegram",
+      "channel": "tass_agency",
+      "postedAt": "2026-12-24T14:01:02Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:0f1697a519ba129ecf4d08bfcbb0b60b925c271eb65783d160a580e7d8bfdaac",
+      "excerpt": "Главные новости к этому часу: ▪️Россия и Украина обменялись телами военных. ▪️Путин анонсировал введение почетного звания Заслуженный реставратор РФ. ▪️Минобороны сообщило о 346 нарушениях перемирия со стороны ВСУ. ▪️Куренкову присвоили звание генерала армии. ▪️\"Длинное перемирие\" на Украине вместо трех кратких не обсуждалось, сообщил Песков. Подробнее о заявлениях пресс-секретаря — в материале ТАСС. ▪️Мария Захарова заявила о расширении ответного стоп-листа для чиновников ЕС ▪️Теща экс-депутата Белоусова получила пять лет условно по делу о взяточничестве. ▪️В России появится альтернативный механизм приобретения жилья, заявил Хуснуллин. ▪️Турция начала процедуры по отказу от владения ЗРС С-400. ▪️Мособлдума поддержала переименование Ногинска в Богородск. ▪️Компаниям шоумена Реввы ограничили деятельность в России, сообщили \"Известия\". ▪️В России с января начнут действовать новые правила для иностранцев с РВП и ВНЖ. ✔ Подпишись на ТАСС в \"Максе\"",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5g7pcur532p",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-24T13:45:10Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:9472dbaa0ae2be707cd956c94f384230d07806c4721b2153673f6e877cde17ef",
+      "excerpt": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire reut.rs/4jWVeCM",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n5fkqsvzfz2o",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-24T07:30:12Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:c050284b8c2b3c60c2321240bc7140f8dd9e6cab7f172f3aecea8b644c347d63",
+      "excerpt": "In rare interviews with the AP, former prisoners detained in makeshift prisons by Sudan’s Rapid Support Forces say the paramilitary group starved and beat them, and sometimes forced them to live with decomposing bodies.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/afp.com/post/3n5fy3hgaji27",
+      "platform": "bluesky",
+      "channel": "afp.com",
+      "postedAt": "2026-12-24T11:28:48Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:a0ef586f1dbd7438af1379ca17aa307fa6aeb8ce3ce129b2dfb5e62126599c65",
+      "excerpt": "🇺🇦🇷🇺 Le cessez-le-feu à l'occasion de Noël entre Moscou et Kiev est entré en vigueur, peu après des bombardements russes qui ont fait au moins douze morts et provoqué des coupures d'électricité sur le sol ukrainien ⤵️",
+      "placeNames": [
+        "Krainie"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/afp.com/post/3n5df557rvl2q",
+      "platform": "bluesky",
+      "channel": "afp.com",
+      "postedAt": "2026-12-23T10:44:24Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:aeec44a4a4e5f1d30fe2b1a728d3287c153ebf43b8881b55eb763d5fe6103d51",
+      "excerpt": "🇺🇸🇮🇱 Donald Trump a minimisé les chances d'une nouvelle offensive des États-Unis et Israël contre l'Iran après sa première rencontre avec le nouveau Premier ministre israélien, Gadi Eisenkot ⤵️",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5fwi5upqn2e",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-24T11:00:06Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:82653ebe4b0ea7ee12e9ef8bfc3282a18bf7a6344f1408386625632f004f8f9a",
+      "excerpt": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold https://aje.news/uqylqw",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ewmugk372k",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-24T01:30:04Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:722ebbe2ad687a45b752bce4a37d08ad24a2a36796a4b9e03e18f00aaa910730",
+      "excerpt": "Myanmar to pause offensives over Christmas as air strikes continue https://aje.news/0fxuu9",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ej7piubu22",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-23T21:30:05Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:2dc72f10be3aac8ff5018d285feb9c8baf7af8a973b5a204611e3d9ea891e6a8",
+      "excerpt": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire https://aje.news/s5b8do",
+      "placeNames": [
+        "Kyiv"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n5fyxbl2nt2n",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-24T11:44:21Z",
+      "retrievedAt": "2026-12-24T14:20:43Z",
+      "contentHash": "sha256:c6f6118322576c296d42cf31c32da55278c2bdd681aed9e699ad5203668208e8",
+      "excerpt": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks. n.pr/4lY2DmA",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "collected",
+        "read": 12,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "collected",
+        "read": 20,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 3,
+        "collected": 3
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}
