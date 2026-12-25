@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-25T1417Z-maritime-chokepoints",
+  "collectedAt": "2026-12-25T14:17:14Z",
+  "brief": {
+    "id": "maritime-chokepoints",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "b8b61ed3"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5hnsug6xo2o",
+      "platform": "bluesky",
+      "channel": "reuters.com",
+      "postedAt": "2026-12-25T03:30:21Z",
+      "retrievedAt": "2026-12-25T14:17:14Z",
+      "contentHash": "sha256:a7cb01045f2d3f56c96ffd97fec360473f2bad76f0f0b5f4d3363af63cf6e598",
+      "excerpt": "South Korea battles oil spill in rough seas after tankers collide reut.rs/4B3il4p",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5hdqid22a2t",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-25T00:30:04Z",
+      "retrievedAt": "2026-12-25T14:17:14Z",
+      "contentHash": "sha256:6860a2635a9b6501c7a0848b0a1f2d578819ea6aec5ed6b9f812727affeb0545",
+      "excerpt": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5giw77qj525",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-24T16:30:05Z",
+      "retrievedAt": "2026-12-25T14:17:14Z",
+      "contentHash": "sha256:ab025bbd907310c3a3d59db4a38361a5a7fd472c6e710d1000bb5b27eec67a3e",
+      "excerpt": "Two Indian crew missing after tankers struck off Oman coast https://aje.news/hguyth",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "nothing matched",
+        "read": 12,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "nothing matched",
+        "read": 20,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}

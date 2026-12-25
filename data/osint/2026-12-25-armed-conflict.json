@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "2026-12-25T1416Z-armed-conflict",
+  "collectedAt": "2026-12-25T14:16:37Z",
+  "brief": {
+    "id": "armed-conflict",
+    "revision": 2
+  },
+  "collector": {
+    "role": "agent",
+    "runId": "07792592"
+  },
+  "items": [
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20998",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T16:54:07Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:8211550876d0f2523e2afb4ec497364eb14648de2744b2c5d1a728c07613ddda",
+      "excerpt": "📸 Ukrainian servicemen at the frontline in the Kharkiv region. October 2022 Photo: Slava Ratynski",
+      "placeNames": [
+        "Kharkiv"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/ukrainenowenglish/20995",
+      "platform": "telegram",
+      "channel": "ukrainenowenglish",
+      "postedAt": "2022-10-23T15:22:01Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:dc9b93242c37ac2f4a378228470f3f1236d715c0c36c8afa7d1feef46af4c92a",
+      "excerpt": "❤️🩹 This is Hanna, her pigeon Serhii, and a toy rabbit at the railway station in Przemyśl, Poland The woman and her daughter were forced to leave Zaporizhzhia due to constant shelling. When Hanna told her story to Diana, the author of this photo, she cried. But then she took a toy rabbit and started playing with Serhiiko the Pigeon. Photo: @diana__djan",
+      "placeNames": [
+        "Zaporizhzhia"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://t.me/tass_agency/412700",
+      "platform": "telegram",
+      "channel": "tass_agency",
+      "postedAt": "2026-12-25T12:06:16Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:25f3a0cce687e6389f4908edbb9f95619501daeb114dead47fbe81c6d2f13589",
+      "excerpt": "Мишустин от лица правительства поздравил Путина с наступающим Новым годом, пожелал победы, мира и добра. ✔ Подпишись на ТАСС в \"Максе\"",
+      "placeNames": [
+        "Добра"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/apnews.com/post/3n5fkqsvzfz2o",
+      "platform": "bluesky",
+      "channel": "apnews.com",
+      "postedAt": "2026-12-24T07:30:12Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:c050284b8c2b3c60c2321240bc7140f8dd9e6cab7f172f3aecea8b644c347d63",
+      "excerpt": "In rare interviews with the AP, former prisoners detained in makeshift prisons by Sudan’s Rapid Support Forces say the paramilitary group starved and beat them, and sometimes forced them to live with decomposing bodies.",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/afp.com/post/3n5fy3hgaji27",
+      "platform": "bluesky",
+      "channel": "afp.com",
+      "postedAt": "2026-12-24T11:28:48Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:a0ef586f1dbd7438af1379ca17aa307fa6aeb8ce3ce129b2dfb5e62126599c65",
+      "excerpt": "🇺🇦🇷🇺 Le cessez-le-feu à l'occasion de Noël entre Moscou et Kiev est entré en vigueur, peu après des bombardements russes qui ont fait au moins douze morts et provoqué des coupures d'électricité sur le sol ukrainien ⤵️",
+      "placeNames": [
+        "Krainie"
+      ],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/afp.com/post/3n5df557rvl2q",
+      "platform": "bluesky",
+      "channel": "afp.com",
+      "postedAt": "2026-12-23T10:44:24Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:aeec44a4a4e5f1d30fe2b1a728d3287c153ebf43b8881b55eb763d5fe6103d51",
+      "excerpt": "🇺🇸🇮🇱 Donald Trump a minimisé les chances d'une nouvelle offensive des États-Unis et Israël contre l'Iran après sa première rencontre avec le nouveau Premier ministre israélien, Gadi Eisenkot ⤵️",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ipdbaxh62g",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-25T13:30:05Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:2de3aeb01cd3433e83c9499929261490773cb34a9ca4feb00a2f5f0a36f4fb91",
+      "excerpt": "Russia says ceasefire holding as both sides report thousands of violations https://aje.news/9ad0ic",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5iaahyu572t",
+      "platform": "bluesky",
+      "channel": "aljazeera.com",
+      "postedAt": "2026-12-25T09:00:05Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:77d1c1de66585c9162c2e99215fddeb3fa992963b9a665e3e4783bb8f11bd13b",
+      "excerpt": "Russia launches blitz on Ukraine before ceasefire, insists it is winning https://aje.news/w62khr",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n5gdy6tbv72n",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-24T15:01:43Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:1e429fa6b6499c88a9343fc09ea2c190f978b4a90c9475843f25007a8facd58f",
+      "excerpt": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas. n.pr/4BMyxHh",
+      "placeNames": [],
+      "relatedTo": []
+    },
+    {
+      "kind": "userGenerated",
+      "url": "https://bsky.app/profile/npr.org/post/3n5fyxbl2nt2n",
+      "platform": "bluesky",
+      "channel": "npr.org",
+      "postedAt": "2026-12-24T11:44:21Z",
+      "retrievedAt": "2026-12-25T14:16:37Z",
+      "contentHash": "sha256:c6f6118322576c296d42cf31c32da55278c2bdd681aed9e699ad5203668208e8",
+      "excerpt": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks. n.pr/4lY2DmA",
+      "placeNames": [],
+      "relatedTo": []
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "channel": "telegram/bbcbreaking",
+        "outcome": "nothing matched",
+        "read": 3,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "telegram/ukrainenowenglish",
+        "outcome": "collected",
+        "read": 12,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "telegram/tass_agency",
+        "outcome": "collected",
+        "read": 20,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/reuters.com",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      },
+      {
+        "channel": "bluesky/apnews.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 1,
+        "collected": 1
+      },
+      {
+        "channel": "bluesky/afp.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/aljazeera.com",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/npr.org",
+        "outcome": "collected",
+        "read": 40,
+        "matched": 2,
+        "collected": 2
+      },
+      {
+        "channel": "bluesky/bbcnews.bsky.social",
+        "outcome": "no public posts",
+        "reason": "served nothing readable"
+      },
+      {
+        "channel": "mastodon/theguardian",
+        "outcome": "nothing matched",
+        "read": 40,
+        "matched": 0,
+        "collected": 0
+      }
+    ]
+  }
+}
